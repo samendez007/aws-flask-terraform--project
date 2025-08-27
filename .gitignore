@@ -5,4 +5,7 @@
 .DS_Store
 __pycache__/
 *.pyc
-venv/
+venv/.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfvars
